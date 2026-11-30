@@ -1,0 +1,15 @@
+# Production profile: Oracle + PL/SQL settlement procedures (see db/oracle/).
+# Requires the Oracle JDBC driver (com.oracle.database.jdbc:ojdbc11) on the classpath.
+spring:
+  datasource:
+    url: ${ORACLE_JDBC_URL}
+    username: ${ORACLE_USER}
+    password: ${ORACLE_PASSWORD}
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.Oracle12cDialect
+    open-in-view: false
