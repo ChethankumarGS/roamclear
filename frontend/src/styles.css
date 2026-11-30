@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f6f8fa; color: #1f2937; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 28px 20px 60px; }
+header h1 { margin: 0; font-size: 30px; color: #0f3d2e; }
+.sub { margin: 2px 0 12px; color: #4b5563; }
+.demo-banner { background: #fff8e1; border: 1px solid #f0dfa0; border-radius: 8px; padding: 10px 14px; font-size: 13.5px; color: #6b5d1f; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 20px 0 28px; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 4px; }
+.card .num { font-size: 24px; font-weight: 650; }
+.card .num.warn { color: #b45309; }
+.card .lbl { font-size: 12.5px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.04em; }
+h2 { font-size: 17px; margin: 26px 0 10px; color: #0f3d2e; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden; font-size: 13.5px; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #eef0f2; }
+th { background: #f0f4f2; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #4b5563; }
+tr:last-child td { border-bottom: none; }
+.r { text-align: right; font-variant-numeric: tabular-nums; }
+.mono { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12.5px; }
+.muted { color: #6b7280; }
+.note { color: #4b5563; font-size: 12.5px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; }
+.badge.amber { background: #fef3c7; color: #92400e; }
+.badge.red { background: #fee2e2; color: #b91c1c; }
+.badge.purple { background: #ede9fe; color: #6d28d9; }
+.badge.gray { background: #f3f4f6; color: #4b5563; }
+.error { color: #b91c1c; }
+.loading { color: #6b7280; }
+footer { margin-top: 34px; font-size: 12.5px; color: #6b7280; border-top: 1px solid #e5e7eb; padding-top: 14px; }
